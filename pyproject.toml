@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rlmcco"
+version = "1.0.0"
+description = "Room-Ladder Memetic Cuckoo Catfish Optimizer for stochastic bi-objective operating room scheduling"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "Mariem Menaa" },
+  { name = "Takwa Tlili" },
+  { name = "Saoussen Krichen" },
+]
+keywords = ["operating room scheduling", "metaheuristic", "memetic algorithm", "cuckoo catfish optimizer",
+            "stochastic optimization", "bi-objective", "sample average approximation"]
+dependencies = [
+  "numpy>=1.23",
+  "pandas>=1.5",
+  "scipy>=1.9",
+  "openpyxl>=3.0",
+  "matplotlib>=3.6",
+  "joblib>=1.2",
+  "numba>=0.57",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+rlmcco = "rlmcco.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["rlmcco*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

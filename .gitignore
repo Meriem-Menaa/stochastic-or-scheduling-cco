@@ -1,0 +1,21 @@
+# ---- PRIVATE benchmark data: never commit ---------------------------------------------------------
+data/*.xlsx
+data/*.xls
+data/private/
+**/Instance_*.xlsx
+**/Instance*_fixed.xlsx
+!data/synthetic_demo.xlsx
+
+# ---- results / caches -----------------------------------------------------------------------------
+results/
+*.pkl
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "rlmcco: Room-Ladder Memetic Cuckoo Catfish Optimizer for Stochastic Bi-Objective Operating Room Scheduling"
+version: 1.0.0
+authors:
+  - family-names: Menaa
+    given-names: Mariem
+  - family-names: Tlili
+    given-names: Takwa
+  - family-names: Krichen
+    given-names: Saoussen
+preferred-citation:
+  type: article
+  title: "A Room-Ladder Memetic Cuckoo Catfish Optimizer for Stochastic Bi-Objective Operating Room Scheduling with Surgeon Preferences and Collaborative Surgeries"
+  authors:
+    - family-names: Menaa
+      given-names: Mariem
+    - family-names: Tlili
+      given-names: Takwa
+    - family-names: Krichen
+      given-names: Saoussen
+  year: 2026
+  notes: "Manuscript under preparation. Add journal / DOI when available."
